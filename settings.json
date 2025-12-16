@@ -1,0 +1,86 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "ui_font_size": 18,
+  "buffer_font_size": 20,
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "One Dark"
+  },
+  "ui_font_weight": 500,
+  "ui_font_family": "Inter",
+  "buffer_font_family": "JetBrains Mono",
+  "autosave": "on_focus_change",
+  "base_keymap": "JetBrains",
+  "lsp": {
+    "jdtls": {
+      "binary": {
+        "path": "/home/manikanta-reddy/tools/jdtls/bin/jdtls",
+        "arguments": [],
+        "env": {},
+        "ignore_system_version": true
+      },
+      "initialization_options": {
+        "settings": {
+          "java": {
+            "home": "/usr/lib/jvm/java-21-openjdk-amd64"
+          }
+        }
+      }
+    }
+  },
+  "languages": {
+    "Java": {
+      "formatter": "language_server",
+      "format_on_save": "on"
+    }
+  },
+  "soft_wrap": "none",
+  "allow_rewrap": "in_comments",
+  "minimap": {
+    "show": "always"
+  },
+  "cursor_shape": "bar",
+  "experimental.theme_overrides": {
+    "background": "#000",
+    "editor.background": "#000",
+    "editor.active_line.background": "#00ff0005",
+    "panel.background": "#000",
+    "toolbar.background": "#000",
+    "status_bar.background": "#000",
+    "tab_bar.background": "#000",
+    "tab.active_background": "#00ff0005",
+    "tab.inactive_background": "#000",
+    "editor.gutter.background": "#000",
+    "title_bar.background": "#000",
+    "border": "#00ff0020",
+    "panel.indent_guide": "#00ff0020",
+    "panel.indent_guide_active": "#00ff0020",
+    "editor.indent_guide": "#00ff0020",
+    "editor.indent_guide_active": "#00ff0020",
+    "pane_group.border": "#000",
+    "minimap.thumb.background": "#00ff0005",
+    "minimap.thumb.active_background": "#00ff0010",
+    "minimap.thumb.hover_background": "#00ff0010",
+    "minimap.thumb.border": "#00ff0030",
+    "border.variant": "#00ff0030",
+    "scrollbar.track.border": "#00ff0030",
+    "scrollbar.thumb.active_background": "#00ff0030",
+    "scrollbar.thumb.background": "#00ff0010",
+    "scrollbar.thumb.hover_background": "#00ff0005",
+    "elevated_surface.background": "#000",
+    "panel.overlay_background": "#000",
+    "players": [
+      {
+        "cursor": "#00ff0080"
+      }
+    ]
+  }
+}

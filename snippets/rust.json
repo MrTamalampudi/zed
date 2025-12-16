@@ -1,0 +1,7 @@
+{
+  "fn": {
+    "prefix": "fn",
+    "body": ["fn $1() {\n$2\n}"],
+    "description": "testing"
+  }
+}
